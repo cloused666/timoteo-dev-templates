@@ -1,0 +1,55 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<link href="https://api.fontshare.com/v2/css?f[]=clash-display@500,600,700&f[]=general-sans@500,600&display=swap" rel="stylesheet">
+<style>html,body{margin:0;padding:0}svg{display:block}</style>
+</head>
+<body>
+<script>
+// layout measured pixel-by-pixel on the real (recovered) pear label
+const q = new URLSearchParams(location.search);
+const F = q.get('f') || 'apple';
+const CFG = {
+  apple: {
+    tint: '#ff6464', accent: '#f3675a', ink: '#114846',
+    sub: 'traditionnel', alc: '4', name: ['Sweet', 'Apple'],
+    art: { href: 'art-apple2.png', x: 187, y: 420, w: 259, h: 240 },
+  },
+  exotic: {
+    tint: '#9494ff', accent: '#9083f5', ink: '#114846',
+    sub: 'semi-sweet', alc: '4', name: ['Exotic', 'Mix'],
+    art: { href: 'art-exotic2.png', x: 130, y: 420, w: 372, h: 240 },
+  },
+}[F];
+
+document.body.innerHTML = `
+<svg xmlns="http://www.w3.org/2000/svg" width="636" height="1164" viewBox="0 0 636 1164">
+  <defs>
+    <path id="arcTop" d="M108 644 A 230 265 0 1 1 524 644" fill="none"/>
+    <path id="arcBottom" d="M101 708 A 262 307 0 0 0 531 708" fill="none"/>
+  </defs>
+  <rect x="0" y="0" width="636" height="1164" fill="${CFG.tint}"/>
+  <ellipse cx="316" cy="532" rx="284" ry="377" fill="none" stroke="#fff" stroke-width="10"/>
+  <ellipse cx="316" cy="532" rx="272" ry="365" fill="#fff"/>
+  <text font-family="'Clash Display'" font-weight="600" font-size="86" fill="${CFG.accent}" letter-spacing="2">
+    <textPath href="#arcTop" startOffset="50%" text-anchor="middle">FRUIT CIDER</textPath>
+  </text>
+  <text x="316" y="362" text-anchor="middle" font-family="'General Sans'" font-weight="500" font-size="36" fill="#6b6f66">Sidre</text>
+  <text x="316" y="412" text-anchor="middle" font-family="'General Sans'" font-weight="500" font-size="36" fill="#6b6f66">${CFG.sub}</text>
+  <line x1="104" y1="437" x2="104" y2="660" stroke="${CFG.accent}" stroke-width="4"/>
+  <line x1="529" y1="437" x2="529" y2="660" stroke="${CFG.accent}" stroke-width="4"/>
+  <text x="66" y="575" text-anchor="middle" font-family="'General Sans'" font-weight="600" font-size="28" fill="${CFG.ink}">330</text>
+  <text x="66" y="612" text-anchor="middle" font-family="'General Sans'" font-weight="500" font-size="25" fill="${CFG.ink}">ml</text>
+  <text x="566" y="575" text-anchor="middle" font-family="'General Sans'" font-weight="600" font-size="28" fill="${CFG.ink}">Alc.</text>
+  <text x="566" y="612" text-anchor="middle" font-family="'General Sans'" font-weight="500" font-size="25" fill="${CFG.ink}">${CFG.alc}%</text>
+  <image href="${CFG.art.href}" x="${CFG.art.x}" y="${CFG.art.y}" width="${CFG.art.w}" height="${CFG.art.h}" style="mix-blend-mode:multiply"/>
+  <text x="316" y="701" text-anchor="middle" font-family="'Clash Display'" font-weight="600" font-size="52" fill="${CFG.ink}">${CFG.name[0]}</text>
+  <text x="316" y="794" text-anchor="middle" font-family="'Clash Display'" font-weight="600" font-size="52" fill="${CFG.ink}">${CFG.name[1]}</text>
+  <text font-family="'General Sans'" font-weight="600" font-size="27" fill="${CFG.accent}" letter-spacing="2">
+    <textPath href="#arcBottom" startOffset="50%" text-anchor="middle">MADE WITH 100% NATURAL FRUIT</textPath>
+  </text>
+</svg>`;
+</script>
+</body>
+</html>

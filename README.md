@@ -2,12 +2,12 @@
 
 Coleção de templates organizada para os alunos. Créditos aos autores originais; material compartilhado com autorização informada pelo usuário.
 
-Os arquivos HTML, Shopify e WordPress estão nas pastas abaixo. Os projetos Next.js são forks dos repositórios públicos do [KingOfSites](https://github.com/KingOfSites).
+Os arquivos HTML, Shopify e WordPress estão nas pastas abaixo. Dez projetos de código têm forks na conta `cloused666`; Iron Man, Logitech e Frutas estão nesta coleção como pastas, porque o GitHub limitou temporariamente a criação de novos repositórios. As origens estão na conta [KingOfSites](https://github.com/KingOfSites).
 
 ## Como usar
 
 - **HTML:** abra a pasta do template e use o `index.html`. Banco XP e Kiwify incluem código-fonte e uma versão pronta em `dist/`; a página da live fica em `html/captura-live/live-semanal/`.
-- **Next.js:** abra o repositório correspondente e siga as instruções do projeto. Em geral, instale as dependências e execute o script de desenvolvimento indicado em `package.json`.
+- **Projetos de código:** abra o repositório ou a pasta correspondente e siga as instruções do projeto. Consulte o `package.json` quando houver; os projetos têm tecnologias diferentes apesar de terem sido listados como Next.js.
 - **Shopify:** baixe `tema-para-importar.zip` da pasta do tema e importe-o no painel da sua loja. A subpasta `codigo/` permite consultar os arquivos Liquid, configurações e recursos.
 - **WordPress:** os JSONs são exports de templates do Elementor. Importe-os no Elementor; imagens e PDFs acompanham alguns modelos como referência. A pasta Contabilidade veio em RAR.
 
@@ -26,7 +26,7 @@ Os templates foram organizados a partir dos arquivos fornecidos, sem validação
 | Site médico MedNeeds | [Abrir pasta](html/medneeds) |
 | Carmed | [Abrir pasta](html/carmed) |
 
-## Next.js
+## Projetos de código
 
 | Template | Cópia para alunos | Origem |
 | --- | --- | --- |
@@ -40,9 +40,9 @@ Os templates foram organizados a partir dos arquivos fornecidos, sem validação
 | SaaS landing page | [Abrir repositório](https://github.com/cloused666/template-sass-landing-page) | [KingOfSites](https://github.com/KingOfSites/template-sass-landing-page) |
 | Advocacia | [Abrir repositório](https://github.com/cloused666/mario-souza) | [KingOfSites](https://github.com/KingOfSites/mario-souza) |
 | Joias | [Abrir repositório](https://github.com/cloused666/vivence-joias) | [KingOfSites](https://github.com/KingOfSites/vivence-joias) |
-| Iron Man | [Abrir repositório](https://github.com/cloused666/iron-man) | [KingOfSites](https://github.com/KingOfSites/iron-man) |
-| Logitech | [Abrir repositório](https://github.com/cloused666/logitech-nanobanana-kling-claude) | [KingOfSites](https://github.com/KingOfSites/logitech-nanobanana-kling-claude) |
-| Frutas | [Abrir repositório](https://github.com/cloused666/Fruity) | [KingOfSites](https://github.com/KingOfSites/Fruity) |
+| Iron Man | [Abrir pasta](projetos-extras/iron-man) | [KingOfSites](https://github.com/KingOfSites/iron-man) |
+| Logitech | [Abrir pasta](projetos-extras/logitech-nanobanana-kling-claude) | [KingOfSites](https://github.com/KingOfSites/logitech-nanobanana-kling-claude) |
+| Frutas | [Abrir pasta](projetos-extras/Fruity) | [KingOfSites](https://github.com/KingOfSites/Fruity) |
 
 ## Shopify
 
@@ -90,4 +90,4 @@ Esses materiais são principalmente exports JSON de páginas e imagens de refer�
 
 ## Quantidade
 
-Foram encontrados **51 conjuntos distintos**: 8 HTML, 13 Next.js, 7 Shopify e 23 WordPress. A lista original repete o número 10, por isso o total difere dos 50 anunciados.
+Foram encontrados **51 conjuntos distintos**: 8 HTML, 13 projetos de código, 7 Shopify e 23 WordPress. A lista original repete o número 10, por isso o total difere dos 50 anunciados.

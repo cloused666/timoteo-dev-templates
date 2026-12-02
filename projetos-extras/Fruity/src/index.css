@@ -1,0 +1,285 @@
+﻿* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  font-family: "General Sans", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+}
+
+img {
+  -webkit-user-drag: none;
+  pointer-events: none;
+}
+
+/*
+ * Full-screen fluid copy of the 1440x1024 Figma frame: sizes are fractions
+ * of the viewport width (1440px = 100vw), capped by height fractions so wide
+ * or short windows keep the design's proportions without scrolling or bars.
+ */
+/* unidade de design responsiva e FLUIDA:
+ * - em 1440px+ de largura: 1vw (fiel ao frame), limitada pela altura
+ * - abaixo disso cresce continuamente em relação à largura, até a lata
+ *   ocupar ~57vw num celular de 390px — sem salto de breakpoint
+ * --uf: idem para as frutas soltas, crescendo menos (não engolem a lata) */
+:root {
+  --u: min(1.40625vh, max(1vw, 8.3px + 0.424vw));
+  --uf: min(1.40625vh, max(1vw, 5.5px + 0.618vw));
+}
+
+.stage {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+}
+
+/* --------------------------------- navbar -------------------------------- */
+
+.nav {
+  position: absolute;
+  inset: 0 0 auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: calc(1.53 * var(--u)) calc(1.88 * var(--u));
+  z-index: 60;
+}
+
+.logo {
+  font-family: "Clash Display", sans-serif;
+  font-size: calc(2.78 * var(--u));
+  font-weight: 700;
+  line-height: 1;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: calc(4.17 * var(--u));
+}
+
+.links a {
+  color: #000;
+  text-decoration: none;
+  font-size: calc(1.18 * var(--u));
+  font-weight: 500;
+  transition: opacity 0.2s;
+}
+
+.links a:hover {
+  opacity: 0.65;
+}
+
+.aux {
+  gap: calc(1.39 * var(--u));
+}
+
+.sep {
+  font-size: calc(1.05 * var(--u));
+}
+
+/* ------------------------------- giant word ------------------------------ */
+
+/* the Figma Labels strip: 1402x553 at (19,108), overflow clipped, words slide */
+.word {
+  position: absolute;
+  left: 1.32vw;
+  top: 10.55vh;
+  width: 97.36vw;
+  height: 54vh;
+  overflow: hidden;
+  z-index: 8;
+  pointer-events: none;
+}
+
+.wordStrip {
+  position: absolute;
+  inset: 0;
+}
+
+.bigWord {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-52%);
+  text-align: center;
+  font-family: "Clash Display", sans-serif;
+  font-size: calc(31.24 * var(--u));
+  line-height: 1.23;
+  font-weight: 600;
+  color: #ffffff;
+  white-space: nowrap;
+}
+
+/* --------------------------- background slider --------------------------- */
+
+.bgStrip {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.bgPanel {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 104vw;
+}
+
+/* --------------------------------- fruits -------------------------------- */
+
+.fruitLayer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.fruit {
+  position: absolute;
+}
+
+.fruit img {
+  display: block;
+  height: auto;
+}
+
+/* -------------------------------- carousel ------------------------------- */
+
+.carousel {
+  position: absolute;
+  inset: 0;
+  z-index: 25;
+  cursor: grab;
+  touch-action: none; /* arrastar troca o sabor também no touch */
+}
+
+.carousel:active {
+  cursor: grabbing;
+}
+
+.canWrap {
+  position: absolute;
+  left: 50%;
+  top: 47.4%;
+  width: calc(22.08 * var(--u));
+  aspect-ratio: 318 / 582;
+  transform: translate(-50%, -50%);
+}
+
+/* caixa com a MESMA geometria da lata (sem transform nem z-index, para não
+ * criar stacking context) — as folhas moram nela e escalam junto com a lata
+ * em qualquer proporção de janela */
+.leafAnchor {
+  position: absolute;
+  left: calc(50% - 11.04 * var(--u));
+  top: calc(47.4% - 20.205 * var(--u));
+  width: calc(22.08 * var(--u));
+  aspect-ratio: 318 / 582;
+  pointer-events: none;
+}
+
+.canImg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+
+.photoCan {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.canOverlay {
+  position: absolute;
+  inset: 0;
+  mix-blend-mode: multiply;
+  mask-size: 100% 100%;
+  -webkit-mask-size: 100% 100%;
+  mask-repeat: no-repeat;
+  -webkit-mask-repeat: no-repeat;
+}
+
+.canTint {
+  position: absolute;
+  inset: 0;
+}
+
+.canLabel {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* ------------------------------ floor shadows ---------------------------- */
+
+.floorShadow {
+  position: absolute;
+  left: 50%;
+  top: 74.7%;
+  width: calc(54.58 * var(--u));
+  transform: translateX(-50%);
+  z-index: 12;
+}
+
+.fruitShadow {
+  position: absolute;
+  z-index: 10;
+  opacity: 0.55;
+}
+
+.fruitShadow.left {
+  left: 21.4%;
+  top: 67.3%;
+  width: calc(17.8 * var(--uf));
+}
+
+.fruitShadow.right {
+  left: 61.6%;
+  top: 63%;
+  width: calc(23.2 * var(--uf));
+}
+
+/* --------------------------------- button -------------------------------- */
+
+.shop {
+  position: absolute;
+  left: 50%;
+  bottom: 13.62vh;
+  z-index: 55;
+  border: 0;
+  background: #ffffff;
+  font-family: "Clash Display", sans-serif;
+  font-size: calc(1.64 * var(--u));
+  font-weight: 600;
+  padding: calc(1.25 * var(--u)) calc(2.5 * var(--u));
+  border-radius: 999px;
+  cursor: pointer;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+
+/* ------------------------------- responsivo ------------------------------ */
+
+@media (max-width: 700px) {
+  /* só logo + carrinho na nav */
+  .links:not(.aux) {
+    display: none;
+  }
+
+  /* a palavra gigante estoura a tela de propósito, mas centrada */
+  .bigWord {
+    font-size: calc(24 * var(--u));
+  }
+}
