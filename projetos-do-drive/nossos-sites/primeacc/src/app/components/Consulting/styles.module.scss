@@ -1,0 +1,137 @@
+/***********************************************************
+  CONTAINER PRINCIPAL
+************************************************************/
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: auto;
+  background-color: #ffffff;
+  padding: 40px 20px;
+
+  @media screen and (max-width: 768px) {
+    flex-direction: column;
+    padding: 20px;
+  }
+}
+
+/***********************************************************
+    CONTEÚDO GERAL
+  ************************************************************/
+.content {
+  display: flex;
+  max-width: 1200px;
+  width: 100%;
+  gap: 40px;
+
+  @media screen and (max-width: 768px) {
+    flex-direction: column;
+    gap: 20px;
+  }
+}
+
+/***********************************************************
+    SEÇÃO DA ESQUERDA (IMAGEM)
+  ************************************************************/
+.leftside {
+  flex: 1;
+
+  img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+}
+
+/***********************************************************
+    SEÇÃO DA DIREITA (TEXTO E BOTÕES)
+  ************************************************************/
+.rightside {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+
+  h1 {
+    color: #000;
+    font-family: "Inter", Arial, sans-serif;
+    font-size: 45px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 64px; /* 142.222% */
+
+    @media screen and (max-width: 768px) {
+      font-size: 1.5rem;
+      text-align: center;
+      line-height: 1.5;
+    }
+  }
+
+  p {
+    color: #000;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 24px; /* 150% */
+
+    @media screen and (max-width: 768px) {
+      text-align: center;
+    }
+  }
+}
+
+/***********************************************************
+    BOTÕES
+  ************************************************************/
+.buttons {
+  display: flex;
+  gap: 20px;
+  color: #fff;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 20px; /* 125% */
+
+  @media screen and (max-width: 768px) {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .buttonPrimary,
+  .buttonSecondary {
+    color: #fff;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 20px; /* 125% */
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+
+  .buttonPrimary {
+    background-color: #000;
+    color: #fff;
+    border: none;
+
+    &:hover {
+      background-color: #333;
+    }
+  }
+
+  .buttonSecondary {
+    background-color: transparent;
+    color: #000;
+    font-family: "Inter", sans-serif;
+    text-decoration: underline;
+    &:hover {
+      background-color: #000;
+      color: #fff;
+    }
+  }
+}

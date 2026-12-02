@@ -1,0 +1,92 @@
+.aboutUs {
+  background-color: #ffffff;
+  padding: 5rem 0;
+  color: black;
+  font-family: "Inter", sans-serif;
+
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+  }
+
+  .content {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 3rem;
+  }
+
+  .textContent {
+    flex: 1;
+    min-width: 300px;
+  }
+
+  .title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #000000;
+    margin-bottom: 1.5rem;
+  }
+
+  .description {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    color: #000000;
+    margin-bottom: 1rem;
+  }
+
+  .achievements {
+    list-style-type: none;
+    padding: 0;
+    margin-top: 2rem;
+
+    li {
+      display: flex;
+      align-items: center;
+      margin-bottom: 1rem;
+    }
+
+    .icon {
+      font-size: 1.5rem;
+    }
+
+    .text {
+      font-size: 1.1rem;
+      color: #000000;
+      font-weight: 600;
+    }
+  }
+
+  .imageContent {
+    flex: 1;
+    min-width: 300px;
+  }
+
+  .image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+
+  .achievements {
+    .icon {
+      margin-right: 16px;
+    }
+    img {
+      width: 5%;
+      height: 5%;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .content {
+      flex-direction: column-reverse;
+    }
+
+    .imageContent {
+      margin-bottom: 2rem;
+    }
+  }
+}

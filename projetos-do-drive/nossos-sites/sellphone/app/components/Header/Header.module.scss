@@ -1,0 +1,44 @@
+.header {
+  padding: 1rem 0;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav {
+  display: flex;
+  gap: 2rem;
+
+  a {
+    text-decoration: none;
+    color: #000;
+    font-weight: 500;
+  }
+}
+
+.cart {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cartCount {
+  background: #000;
+  color: #fff;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+

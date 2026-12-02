@@ -1,0 +1,113 @@
+/************************************************************
+  BANNER SECTION
+************************************************************/
+.container {
+  position: relative;
+  width: 100%;
+  height: 50vh;
+  background-image: url("/pictures/handshake2.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+
+  /* Media query para telas menores (celulares) */
+  @media screen and (max-width: 768px) {
+    height: 70vh; /* Reduz o tamanho para se ajustar melhor */
+    justify-content: center; /* Centraliza o conteúdo em telas menores */
+  }
+}
+
+/* Adicionando o retângulo preto translúcido */
+.container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 1;
+}
+
+/************************************************************
+  CONTEÚDO DO BANNER
+************************************************************/
+.content {
+  position: relative;
+  padding: 40px;
+  color: #fff;
+  margin: 0 auto;
+  max-width: 1440px;
+
+  width: 100%;
+  z-index: 2;
+
+  h1 {
+    color: #fff;
+    font-family: "Inter", sans-serif;
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 42px;
+    margin-bottom: 20px;
+
+    /* Ajuste para celulares */
+    @media screen and (max-width: 768px) {
+      font-size: 24px;
+      text-align: center;
+    }
+  }
+
+  p {
+    color: #fff;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 26px;
+    margin-bottom: 20px;
+
+    /* Ajuste para celulares */
+    @media screen and (max-width: 768px) {
+      font-size: 14px;
+      text-align: center;
+    }
+  }
+
+  /* Centralizar o conteúdo para celulares */
+  @media screen and (max-width: 768px) {
+    padding: 20px;
+    text-align: center;
+  }
+}
+
+/************************************************************
+  BOTÃO DO BANNER
+************************************************************/
+/************************************************************
+  BOTÃO DO BANNER
+************************************************************/
+.buttonHeader {
+  background-color: #fff;
+  color: #000;
+  padding: 10px 30px; /* Ajuste de padding para o tamanho ideal */
+  border: none;
+  font-family: "Inter", sans-serif;
+  font-size: 14px; /* Ajuste no tamanho da fonte */
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  max-width: 200px; /* Define um tamanho máximo para o botão */
+  text-align: center;
+
+  /* Ajuste para dispositivos móveis */
+  @media screen and (max-width: 768px) {
+    padding: 8px 20px;
+    font-size: 12px; /* Reduz o tamanho da fonte em celulares */
+    max-width: 160px; /* Define um tamanho máximo menor para celulares */
+  }
+}
+
+.buttonHeader:hover {
+  background-color: #ccc;
+}

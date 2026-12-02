@@ -1,0 +1,27 @@
+.application_list {
+  margin-bottom: 2rem;
+
+  &__title {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: #1e293b;
+  }
+
+  &__items {
+    list-style: none;
+    padding: 0;
+  }
+
+  &__item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+    color: #64748b;
+
+    &::before {
+      content: "•";
+      margin-right: 0.5rem;
+      color: #1e40af;
+    }
+  }
+}

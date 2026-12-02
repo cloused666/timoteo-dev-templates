@@ -1,0 +1,51 @@
+[
+  {
+    "pasta": "projetos-do-drive/templates-em-codigo/gaming-store",
+    "arquivos": 577,
+    "bytes": 35396151,
+    "ignorados": "metadados do macOS, históricos Git, node_modules e caches de build",
+    "arquivo_original": "gaming.zip"
+  },
+  {
+    "pasta": "projetos-do-drive/nossos-sites/maryane",
+    "arquivos": 93,
+    "bytes": 102304301,
+    "ignorados": "metadados do macOS, históricos Git, node_modules e caches de build",
+    "arquivo_original": "maryane.zip"
+  },
+  {
+    "pasta": "projetos-do-drive/templates-em-codigo/e-commerce",
+    "arquivos": 2055,
+    "bytes": 61006435,
+    "ignorados": "metadados do macOS, históricos Git, node_modules e caches de build",
+    "arquivo_original": "E-commerce.zip"
+  },
+  {
+    "pasta": "projetos-do-drive/nossos-sites/upsell-bolt",
+    "arquivos": 24,
+    "bytes": 757345,
+    "ignorados": "metadados do macOS, históricos Git, node_modules e caches de build",
+    "arquivo_original": "upsellBolt.zip"
+  },
+  {
+    "pasta": "projetos-do-drive/templates-em-codigo/cms-ecommerce",
+    "arquivos": 15531,
+    "bytes": 124670743,
+    "ignorados": "metadados do macOS, históricos Git, node_modules e caches de build",
+    "arquivo_original": "CMS-ECOMMERCE.zip"
+  },
+  {
+    "pasta": "projetos-do-drive/nossos-sites/sellphone",
+    "arquivos": 130,
+    "bytes": 4751303,
+    "ignorados": "metadados do macOS, históricos Git, node_modules e caches de build",
+    "arquivo_original": "sellphone.zip"
+  },
+  {
+    "pasta": "projetos-do-drive/nossos-sites/primeacc",
+    "arquivos": 97,
+    "bytes": 3064258,
+    "ignorados": "metadados do macOS, históricos Git, node_modules e caches de build",
+    "arquivo_original": "primeacc.zip"
+  }
+]

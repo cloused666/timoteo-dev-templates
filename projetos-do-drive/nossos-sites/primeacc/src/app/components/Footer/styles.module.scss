@@ -1,0 +1,130 @@
+.footer {
+  background-color: #000;
+  color: #fff;
+  padding: 40px 20px;
+  width: 100%;
+
+  // Se quiser, pode centralizar texto aqui, mas não é obrigatório
+  text-align: center;
+
+  // A partir de 768px, podemos redefinir o padding se quiser
+  @media (min-width: 768px) {
+    padding: 60px 80px;
+  }
+}
+.footerContent {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+// ---------- SEÇÃO DE CIMA ---------- //
+.topSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  // Em telas maiores, deixa as duas colunas lado a lado
+  @media (min-width: 768px) {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+}
+
+.logoSection {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px; // espaço entre logo e links
+
+  .logo {
+    max-width: 150px;
+    margin-bottom: 20px;
+  }
+
+  .languages {
+    display: flex;
+    gap: 10px;
+    font-size: 14px;
+    opacity: 0.8;
+  }
+
+  .contactButton {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background-color: transparent;
+    border: 1px solid #fff;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s;
+
+    &:hover {
+      background-color: #fff;
+      color: #000;
+    }
+  }
+
+  // Se quiser ocupar um “espaço fixo” em telas grandes:
+  @media (min-width: 768px) {
+    // Exemplo: flex: 1;
+    // ou width: 30%;
+  }
+}
+
+.linksSection {
+  text-align: center;
+
+  h4 {
+    font-size: 16px;
+    margin-bottom: 20px;
+    font-weight: bold;
+  }
+
+  ul {
+    list-style: none;
+    padding: 0;
+
+    li {
+      margin-bottom: 10px;
+      a {
+        text-decoration: none;
+        color: #fff;
+        opacity: 0.8;
+        transition: opacity 0.3s;
+
+        &:hover {
+          opacity: 1;
+        }
+      }
+    }
+  }
+
+  @media (min-width: 768px) {
+    // Exemplo: flex: 1;
+    // ou width: 30%;
+  }
+}
+
+// ---------- SEÇÃO DE BAIXO ---------- //
+.bottomSection {
+  // Por padrão, no mobile, vem embaixo da topSection
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+  font-size: 12px;
+  opacity: 0.8;
+
+  span {
+    margin: 5px 0;
+  }
+
+  // Em telas maiores, pode alinhar esses itens em linha
+  @media (min-width: 768px) {
+    flex-direction: row;
+    justify-content: center; // ou space-between
+    span {
+      margin: 0 10px;
+    }
+  }
+}

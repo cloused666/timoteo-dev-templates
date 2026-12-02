@@ -1,0 +1,262 @@
+/*********************************************
+  CONTAINER GERAL
+*********************************************/
+.container {
+  width: 100%;
+  background: #141413;
+}
+
+/*********************************************
+  HEADER CONTENT (logo, button, hamburger)
+*********************************************/
+.content {
+  margin: 0 auto;
+  max-width: 1440px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 70px;
+  padding: 0 20px;
+
+  /* Logo */
+  .logo {
+    img {
+      width: 283px;
+      height: auto;
+      object-fit: contain;
+    }
+  }
+
+  /* Botão (desktop) */
+  .buttonHeader {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    background-color: transparent;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border: 1px solid #fff;
+    font-family: "Inter", sans-serif;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s ease;
+
+    &:hover {
+      background-color: #fff;
+      color: #141413;
+      transform: translateY(-2px);
+    }
+    &:focus {
+      outline: none;
+      box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.6);
+    }
+  }
+
+  /* Ícone hamburger (mobile) */
+  .hamburger {
+    display: none; /* oculto no desktop */
+    width: 30px;
+    height: 20px;
+    position: relative;
+    cursor: pointer;
+
+    span {
+      background: #fff;
+      display: block;
+      position: absolute;
+      height: 3px;
+      width: 100%;
+      border-radius: 3px;
+      transition: 0.3s ease;
+
+      &:nth-child(1) {
+        top: 0;
+      }
+      &:nth-child(2) {
+        top: 8px;
+      }
+      &:nth-child(3) {
+        bottom: 0;
+      }
+    }
+
+    &.open {
+      span:nth-child(1) {
+        transform: rotate(45deg);
+        top: 8px;
+      }
+      span:nth-child(2) {
+        opacity: 0;
+      }
+      span:nth-child(3) {
+        transform: rotate(-45deg);
+        bottom: 8px;
+      }
+    }
+  }
+
+  /* Desktop Navigation */
+  .desktopNav {
+    display: flex;
+    align-items: center;
+
+    ul {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+
+      li {
+        a {
+          color: #fff;
+          text-decoration: none;
+          font-family: "Inter", sans-serif;
+          font-size: 14px;
+          font-weight: 500;
+          transition: color 0.3s ease;
+          padding: 0.5rem 0;
+          position: relative;
+
+          &::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: #fff;
+            transition: width 0.3s ease;
+          }
+
+          &:hover::after {
+            width: 100%;
+          }
+        }
+
+        &.activeLink a {
+          &::after {
+            width: 100%;
+          }
+        }
+      }
+    }
+  }
+}
+
+/*********************************************
+  NAV MENU (MOBILE) 
+*********************************************/
+.mobileMenu {
+  background: #fff;
+  width: 100%;
+  padding: 1rem;
+  box-sizing: border-box;
+
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+
+    .categoryTitle {
+      font-family: "Inter", sans-serif;
+      font-size: 1.2rem;
+      color: #000;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin: 1rem 0 0.5rem 0;
+      border-bottom: 1px solid #2f2f2f; /* linha pra destacar */
+      padding-bottom: 0.25rem;
+    }
+  }
+}
+
+/* Sub-lista de serviços ou outras categorias */
+.servicesList {
+  margin-bottom: 1.5rem;
+  padding-left: 1rem; /* Indentação leve */
+
+  li {
+    padding: 0.75rem 0;
+    text-align: left;
+    display: flex;
+    align-items: center;
+
+    a {
+      flex: 1; /* Link ocupa o espaço */
+      font-family: "Inter", sans-serif;
+      font-size: 1rem;
+      color: #000;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between; /* Empurra a seta pra direita */
+      transition: color 0.2s ease, background-color 0.2s ease;
+      padding: 0.25rem 0.5rem;
+      border-radius: 4px;
+
+      &:hover {
+        color: #fff;
+        background-color: #333;
+      }
+    }
+
+    /* Icone da seta */
+    .arrowIcon {
+      width: 18px;
+      height: auto;
+      margin-left: 0.5rem;
+      transition: transform 0.2s ease;
+      color: #fff;
+    }
+
+    /* Se quiser que a seta se mova ao hover */
+    &:hover .arrowIcon {
+      transform: translateX(4px);
+    }
+  }
+}
+
+/*********************************************
+  Link Ativo
+*********************************************/
+.activeLink {
+  background-color: #333;
+  border-radius: 4px;
+  p {
+    color: #fff;
+
+    .arrowIcon {
+      transform: translateX(4px);
+    }
+  }
+  img {
+    filter: brightness(0) invert(1);
+  }
+}
+
+/*********************************************
+  RESPONSIVIDADE
+*********************************************/
+@media (max-width: 768px) {
+  .content {
+    .buttonHeader {
+      display: none;
+    }
+    .logo {
+      img {
+        width: 180px;
+        height: 90px;
+      }
+    }
+    .hamburger {
+      display: block;
+    }
+    .desktopNav {
+      display: none;
+    }
+  }
+}

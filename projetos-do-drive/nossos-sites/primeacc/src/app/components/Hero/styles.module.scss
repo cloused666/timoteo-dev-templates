@@ -1,0 +1,87 @@
+.hero {
+  background-image: url("/pictures/primeacc.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+  }
+
+  /* 
+   * Retângulo escuro + sombra + texto branco
+   */
+  .container {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 4rem 1rem;
+    position: relative;
+    z-index: 1;
+
+    /* Fundo preto semitransparente para destacar o texto */
+    background-color: rgba(0, 0, 0, 0.7);
+
+    /* Sombra para o “retângulo” */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+
+    /* Deixa todo o texto em branco dentro do container */
+    color: #fff;
+    border-radius: 8px;
+  }
+
+  .title {
+    font-size: 2.5rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    /* Removemos a cor preta (#000) para herdar branco do container */
+    strong {
+      display: block;
+      /* Também herda branco do container */
+    }
+  }
+
+  .subtitle {
+    font-size: 1.25rem;
+    max-width: 600px;
+    /* Removemos a cor preta (#000) para herdar branco do container */
+    margin-bottom: 2rem;
+  }
+
+  .cta {
+    display: flex;
+    gap: 1rem;
+  }
+
+  /*
+   * Ajustes nos botões para ficar harmonizado com fundo escuro e texto branco
+   */
+  .primaryButton,
+  .secondaryButton {
+    padding: 0.75rem 1.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
+    border: 2px solid #fff; /* Borda branca para destaque */
+    background-color: transparent;
+    color: #fff; /* Texto branco por padrão */
+  }
+
+  .primaryButton {
+    &:hover {
+      background-color: #fff; /* Fica branco ao hover */
+      color: #000; /* Texto fica preto ao hover */
+    }
+  }
+
+  .secondaryButton {
+    &:hover {
+      background-color: #fff;
+      color: #000;
+    }
+  }
+}

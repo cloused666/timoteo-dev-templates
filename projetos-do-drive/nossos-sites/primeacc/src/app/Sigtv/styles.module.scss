@@ -1,0 +1,218 @@
+.container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 4rem 1rem;
+}
+
+/**********************************
+   Boxcontent: Limita a largura
+**********************************/
+.boxcontent {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 4rem 1rem;
+  display: flex;
+  gap: 50px;
+  @media screen and (max-width: 768px) {
+    flex-direction: column;
+  }
+}
+
+/* --------------------------
+     HERO SECTION
+--------------------------- */
+.hero {
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: 4rem 1rem;
+  background: #f9fafb;
+
+  @media (min-width: 768px) {
+    flex-direction: row;
+    padding: 6rem 2rem;
+  }
+}
+
+.heroContent {
+  flex: 1;
+}
+
+.heroTitle {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #171717;
+  margin-bottom: 1rem;
+}
+
+.heroSubtitle {
+  font-size: 1.5rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.heroDescription {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #444;
+}
+
+.heroImage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  img {
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  }
+}
+
+/* --------------------------
+     FEATURES SECTION
+--------------------------- */
+.features {
+  background-color: #fff;
+}
+
+.featuresContent {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 3rem 1rem;
+}
+
+.featuresTitle {
+  font-size: 1.75rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  color: #000;
+  text-align: center;
+}
+
+.featuresList {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+
+  @media (min-width: 600px) {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  li {
+    background: #f3f4f6;
+    padding: 1rem 1.5rem;
+    border-radius: 8px;
+    position: relative;
+    font-size: 1rem;
+    color: #333;
+    transition: all 0.3s ease;
+
+    &::before {
+      position: absolute;
+      left: 1rem;
+      color: #16a34a;
+      font-weight: bold;
+      margin-right: 0.5rem;
+    }
+  }
+}
+
+/* --------------------------
+     CTA SECTION
+--------------------------- */
+.ctaSection {
+  background-color: #fff;
+  padding-bottom: 4rem;
+}
+
+.ctaSectionContent {
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: #e5e7eb;
+  border-radius: 8px;
+  padding: 2rem;
+  text-align: center;
+}
+
+.ctaTitle {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #000;
+  margin-bottom: 1rem;
+}
+
+.ctaText {
+  font-size: 1rem;
+  line-height: 1.4;
+  color: #333;
+  margin-bottom: 1rem;
+}
+
+.ctaButton {
+  background-color: #000;
+  color: #fff;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: #333;
+  }
+}
+
+/**********************************
+   MOBILE (até 480px)
+**********************************/
+@media (max-width: 480px) {
+  .boxcontent {
+    padding: 2rem 1rem;
+  }
+
+  .heroTitle {
+    font-size: 2rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1.25rem;
+  }
+
+  .heroDescription {
+    font-size: 0.95rem;
+  }
+
+  .heroImage img {
+    width: 100%;
+    height: auto;
+    max-width: 360px;
+  }
+
+  .features {
+    padding: 2rem 1rem;
+  }
+
+  .featuresTitle {
+    font-size: 1.4rem;
+  }
+
+  .ctaSection {
+    padding: 1.5rem 1rem;
+  }
+
+  .ctaTitle {
+    font-size: 1.25rem;
+  }
+
+  .ctaButton {
+    padding: 0.6rem 1rem;
+    font-size: 0.95rem;
+  }
+}

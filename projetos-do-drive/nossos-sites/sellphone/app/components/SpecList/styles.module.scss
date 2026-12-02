@@ -1,0 +1,35 @@
+.spec_list {
+  margin-bottom: 2rem;
+
+  &__title {
+    font-size: 1.25rem;
+    margin-bottom: 1rem;
+    color: #1e293b;
+  }
+
+  &__items {
+    list-style: none;
+    padding: 0;
+  }
+
+  &__item {
+    display: flex;
+    margin-bottom: 0.5rem;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #e2e8f0;
+
+    &:last-child {
+      border-bottom: none;
+    }
+  }
+
+  &__label {
+    flex: 1;
+    color: #64748b;
+  }
+
+  &__value {
+    color: #1e293b;
+    font-weight: 500;
+  }
+}

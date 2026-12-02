@@ -1,0 +1,22 @@
+.container {
+  background-color: #e7f6ff;
+  display: flex;
+  flex-direction: column;
+  margin-top: 10rem;
+}
+
+.texto {
+  display: flex;
+  justify-content: center;
+  color: black;
+  font-size: 20px;
+  font-weight: 650;
+  margin-bottom: 22px;
+}
+
+@media (max-width: 768px) {
+  .texto {
+    font-size: 15.5px;
+    text-align: center;
+  }
+}
