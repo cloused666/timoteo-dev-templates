@@ -1,6 +1,6 @@
 # TIMOTEO DEV — Templates
 
-Coleção de projetos organizada para os alunos. Os arquivos de origem foram preservados e podem conter licenças e créditos de terceiros.
+Coleção de projetos organizada para os alunos. Os 13 projetos de código da lista têm repositórios próprios na conta `cloused666`. Os arquivos de origem foram preservados e podem conter licenças e créditos de terceiros.
 
 ## Como usar
 
@@ -36,9 +36,9 @@ Coleção de projetos organizada para os alunos. Os arquivos de origem foram pre
 | SaaS landing page | [Abrir](https://github.com/cloused666/template-sass-landing-page) |
 | Advocacia | [Abrir](https://github.com/cloused666/mario-souza) |
 | Joias | [Abrir](https://github.com/cloused666/vivence-joias) |
-| Iron Man | [Abrir](projetos-extras/iron-man) |
-| Logitech | [Abrir](projetos-extras/logitech-nanobanana-kling-claude) |
-| Frutas | [Abrir](projetos-extras/Fruity) |
+| Iron Man | [Abrir](https://github.com/cloused666/iron-man) |
+| Logitech | [Abrir](https://github.com/cloused666/logitech-nanobanana-kling-claude) |
+| Frutas | [Abrir](https://github.com/cloused666/Fruity) |
 
 ## Shopify
 
