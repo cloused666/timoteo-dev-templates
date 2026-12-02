@@ -121,22 +121,22 @@
     "type": "Projeto de código",
     "title": "Iron Man",
     "slug": "iron-man",
-    "url": "https://github.com/cloused666/banco-xp/tree/timoteo-dev-templates/projetos-extras/iron-man",
-    "entrega": "pasta temporaria no GitHub"
+    "url": "https://github.com/cloused666/timoteo-dev-templates/tree/main/projetos-extras/iron-man",
+    "entrega": "pasta no repositório TIMOTEO DEV"
   },
   {
     "type": "Projeto de código",
     "title": "Logitech",
     "slug": "logitech-nanobanana-kling-claude",
-    "url": "https://github.com/cloused666/banco-xp/tree/timoteo-dev-templates/projetos-extras/logitech-nanobanana-kling-claude",
-    "entrega": "pasta temporaria no GitHub"
+    "url": "https://github.com/cloused666/timoteo-dev-templates/tree/main/projetos-extras/logitech-nanobanana-kling-claude",
+    "entrega": "pasta no repositório TIMOTEO DEV"
   },
   {
     "type": "Projeto de código",
     "title": "Frutas",
     "slug": "Fruity",
-    "url": "https://github.com/cloused666/banco-xp/tree/timoteo-dev-templates/projetos-extras/Fruity",
-    "entrega": "pasta temporaria no GitHub"
+    "url": "https://github.com/cloused666/timoteo-dev-templates/tree/main/projetos-extras/Fruity",
+    "entrega": "pasta no repositório TIMOTEO DEV"
   },
   {
     "type": "Shopify",

@@ -98,7 +98,7 @@ function App() {
               </div> */}
               <h1 className="text-4xl md:text-5xl font-bold mb-4">Parabéns!</h1>
               <p className="text-2xl text-purple-200 mb-4">
-                Você comprou os templates do Rei dos Sites
+                Você comprou os templates do TIMOTEO DEV
               </p>
               <p className="text-xl text-purple-200 mb-8">
                 Aproveite agora seu desconto exclusivo no curso Rei do Código{" "}
@@ -273,7 +273,7 @@ function App() {
                       Como funciona a mentoria?
                     </h3>
                     <p className="text-purple-200">
-                      Você terá acesso a uma call com o Rei dos Sites onde
+                      Você terá acesso a uma call com o TIMOTEO DEV onde
                       poderá tirar suas dúvidas e receber orientação
                       personalizada.
                     </p>
@@ -316,7 +316,7 @@ function App() {
       {/* Footer */}
       <footer className="border-t border-purple-800/30 mt-16">
         <div className="container mx-auto px-4 py-8 text-center text-purple-400">
-          © 2024 Rei dos Sites - Todos os direitos reservados
+          © 2024 TIMOTEO DEV - Todos os direitos reservados
         </div>
       </footer>
 
